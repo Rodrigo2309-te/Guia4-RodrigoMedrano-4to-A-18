@@ -1,0 +1,84 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa; /
+}
+
+
+.navbar {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #92e6c5 !important; 
+}
+
+
+.nav-link:hover {
+    color: #92e6c5 !important; 
+    border-bottom: 2px solid #92e6c5; 
+    padding-bottom: 3px;
+    transition: all 0.3s ease; 
+}
+
+section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+h2 {
+    color: #007bff; 
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid #007bff;
+    display: inline-block; 
+    padding-bottom: 5px;
+}
+/
+#carouselExample {
+    max-height: 500px; 
+    overflow: hidden; 
+    border-radius: 10px; 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.5); 
+    border-radius: 50%; 
+    padding: 15px;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05); 
+}
+
+
+.form-control {
+    border: 1px solid #ced4da;
+    border-radius: 8px; 
+    padding: 10px;
+}
+
+
+.form-control:focus {
+    border-color: #007bff; 
+    box-shadow: 0 0 0 0.25rem rgba(0, 123, 255, 0.25);
+}
+
+/
+.btn-primary:hover {
+    transform: translateY(-2px); 
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.4);
+}
+
+
+.btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(40, 167, 69, 0.4);
+}
